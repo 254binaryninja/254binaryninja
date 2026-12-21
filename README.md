@@ -30,7 +30,7 @@ I like systems that are fast, observable, cost-efficient, and **boring in produc
 * **AI in production:** RAG plus multi-provider LLM failover serving **200+ students**
 
 <p align="center">
-  <img src="./assets/cards/activity.svg" alt="GitHub contributions by month over the last year, with streaks and busiest day" width="100%">
+  <img src="./assets/cards/activity.svg" alt="GitHub contributions by month over the last year, with longest streak, best month and busiest day" width="100%">
 </p>
 
 ## Things I help run

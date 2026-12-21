@@ -62,8 +62,8 @@
 <text class="n a in" x="650" y="78" font-size="48" fill="#141414" text-anchor="start" style="animation-delay:0.40s">19 <tspan class="i">days</tspan></text>
 <text class="s" x="651" y="106" font-size="15" fill="#66645e" text-anchor="start">longest streak</text>
 <path d="M650 133H840" stroke="#d9d6cd"/>
-<text class="n a in" x="650" y="178" font-size="48" fill="#141414" text-anchor="start" style="animation-delay:0.60s">1 <tspan class="i">day</tspan></text>
-<text class="s" x="651" y="206" font-size="15" fill="#66645e" text-anchor="start">current streak</text>
+<text class="n a in" x="650" y="178" font-size="48" fill="#141414" text-anchor="start" style="animation-delay:0.60s">422</text>
+<text class="s" x="651" y="206" font-size="15" fill="#66645e" text-anchor="start">in the best month, March</text>
 <path d="M650 233H840" stroke="#d9d6cd"/>
 <text class="n a in" x="650" y="278" font-size="48" fill="#141414" text-anchor="start" style="animation-delay:0.80s">126</text>
 <text class="s" x="651" y="306" font-size="15" fill="#66645e" text-anchor="start">on the busiest day, Oct 11</text>

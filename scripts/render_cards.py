@@ -86,14 +86,12 @@ def parse(payload):
     return cal["totalContributions"], days
 
 
-def streaks(days):
-    """Return (current, longest). A zero today does not end the current streak."""
-    longest = run = before_today = 0
+def longest_streak(days):
+    longest = run = 0
     for _, n in days:
-        before_today = run
         run = run + 1 if n else 0
         longest = max(longest, run)
-    return run or before_today, longest
+    return longest
 
 
 def months(days):
@@ -158,10 +156,10 @@ def trace():
 
 
 def activity(total, days):
-    current, longest = streaks(days)
+    longest = longest_streak(days)
     busy_day, busy = max(days, key=lambda d: d[1])
     by_month = months(days)
-    best = max(n for _, n in by_month) or 1
+    (best_year, best_month), best = max(by_month, key=lambda m: m[1])
     unit = lambda n: f'{n} <tspan class="i">day{"" if n == 1 else "s"}</tspan>'
 
     body = [
@@ -170,7 +168,7 @@ def activity(total, days):
     ]
     base, tall, step = 304, 136, 560 / 12
     for i, ((year, month), n) in enumerate(by_month):
-        h = max(2, tall * n / best)
+        h = max(2, tall * n / (best or 1))
         x, mid, delay = 40 + i * step, 40 + (i + 0.5) * step - 4, 0.3 + i * 0.08
         # The current month is incomplete, so it is drawn in grey.
         color = BLUE if n == best else "#bdb9ae" if i == 11 else INK
@@ -180,7 +178,7 @@ def activity(total, days):
         body.append(text(mid, base + 24, 15, "s", f"{date(year, month, 1):%b}", MUTED, "middle"))
     stats = (
         (unit(longest), "longest streak"),
-        (unit(current), "current streak"),
+        (best, f"in the best month, {date(best_year, best_month, 1):%B}"),
         (busy, f"on the busiest day, {busy_day:%b} {busy_day.day}"),
     )
     for i, (value, label) in enumerate(stats):
@@ -208,9 +206,9 @@ def check():
         return [(end - timedelta(len(counts) - 1 - i), n) for i, n in enumerate(counts)]
 
     end = date(2026, 2, 10)
-    assert streaks(run(end, [1, 1, 1, 0, 2, 2])) == (2, 3)
-    assert streaks(run(end, [1, 0, 2, 2, 0])) == (2, 2), "zero today keeps the streak"
-    assert streaks(run(end, [1, 2, 0, 0])) == (0, 2)
+    assert longest_streak(run(end, [1, 1, 1, 0, 2, 2])) == 3
+    assert longest_streak(run(end, [0, 1, 0, 2, 2])) == 2
+    assert longest_streak(run(end, [0, 0])) == 0
     year = run(end, [1] * 370)
     got = months(year)
     assert len(got) == 12
