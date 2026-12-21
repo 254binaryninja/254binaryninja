@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130" role="img" aria-label="1M+ users">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.t{font-weight:600;fill:#e6edf3}
+.s{fill:#7d8590}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards}
+.in{animation:in .4s ease-out backwards}
+.f{opacity:0;animation:frame .06s steps(1)}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes in{from{opacity:0}}
+@keyframes frame{from,to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="129" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.00s">50K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.06s">100K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.12s">150K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.18s">200K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.24s">250K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.30s">300K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.36s">350K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.42s">400K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.48s">450K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.54s">500K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.60s">550K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.66s">600K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.72s">650K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.78s">700K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.84s">750K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.90s">800K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:0.96s">850K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:1.02s">900K</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-delay:1.08s">950K</text>
+<text class="t a in" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#39d353;animation-duration:.01s;animation-delay:1.14s">1M+</text>
+<text class="s" x="140" y="104" font-size="20" text-anchor="middle">users</text>
+</svg>

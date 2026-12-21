@@ -11,6 +11,12 @@ I like systems that are fast, observable, cost-efficient, and **boring in produc
   <img src="./assets/request-trace.svg" alt="Animated request trace: client → Cloudflare → Kong → Go service → Postgres, with a fraud-detect branch" width="100%">
 </p>
 
+<p align="center">
+  <a href="https://tucheze.com"><img src="./assets/cards/users.svg" alt="1M+ users" width="32.5%"></a>
+  <a href="#things-i-help-run"><img src="./assets/cards/products.svg" alt="6 live products" width="32.5%"></a>
+  <a href="#campus-connect-ai-learning-platform-200-students"><img src="./assets/cards/students.svg" alt="200+ students" width="32.5%"></a>
+</p>
+
 ---
 
 ## At a glance
@@ -22,6 +28,10 @@ I like systems that are fast, observable, cost-efficient, and **boring in produc
 * **Data:** tune PostgreSQL query plans and schemas to cut infrastructure cost
 * **Risk:** built fraud-detection services that sit directly in the transaction path
 * **AI in production:** RAG plus multi-provider LLM failover serving **200+ students**
+
+<p align="center">
+  <img src="./assets/cards/activity.svg" alt="GitHub contributions by month over the last year, with streaks and busiest day" width="100%">
+</p>
 
 ## Things I help run
 

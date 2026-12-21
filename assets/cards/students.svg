@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130" role="img" aria-label="200+ students">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.t{font-weight:600;fill:#e6edf3}
+.s{fill:#7d8590}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards}
+.in{animation:in .4s ease-out backwards}
+.f{opacity:0;animation:frame .06s steps(1)}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes in{from{opacity:0}}
+@keyframes frame{from,to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="129" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.30s">10</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.36s">20</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.42s">30</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.48s">40</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.54s">50</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.60s">60</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.66s">70</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.72s">80</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.78s">90</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.84s">100</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.90s">110</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:0.96s">120</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.02s">130</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.08s">140</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.14s">150</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.20s">160</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.26s">170</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.32s">180</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-delay:1.38s">190</text>
+<text class="t a in" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#d29922;animation-duration:.01s;animation-delay:1.44s">200+</text>
+<text class="s" x="140" y="104" font-size="20" text-anchor="middle">students</text>
+</svg>

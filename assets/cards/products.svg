@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 130" width="280" height="130" role="img" aria-label="6 live products">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.t{font-weight:600;fill:#e6edf3}
+.s{fill:#7d8590}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow .7s cubic-bezier(.2,.8,.2,1) backwards}
+.in{animation:in .4s ease-out backwards}
+.f{opacity:0;animation:frame .06s steps(1)}
+@keyframes grow{from{transform:scaleY(0)}}
+@keyframes in{from{opacity:0}}
+@keyframes frame{from,to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.a{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="279" height="129" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.15s">0</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.21s">0</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.27s">0</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.33s">1</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.39s">1</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.45s">1</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.51s">2</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.57s">2</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.63s">2</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.69s">3</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.75s">3</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.81s">3</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.87s">4</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.93s">4</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:0.99s">4</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:1.05s">5</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:1.11s">5</text>
+<text class="t a f" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-delay:1.17s">5</text>
+<text class="t a in" x="140" y="68" font-size="52" text-anchor="middle" style="fill:#58a6ff;animation-duration:.01s;animation-delay:1.23s">6</text>
+<text class="s" x="140" y="104" font-size="20" text-anchor="middle">live products</text>
+</svg>
